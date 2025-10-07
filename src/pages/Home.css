@@ -1,0 +1,70 @@
+.home-bg {
+  height: 100vh;
+  width: 100vw;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  z-index: auto;
+}
+
+.home-overlay {
+  background: rgba(0,0,0,0.5);
+  padding: 3rem 2rem;
+  border-radius: 16px;
+  color: #fff;
+  text-align: center;
+  max-width: 90vw;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.25);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: auto;
+}
+
+.home-overlay h1 {
+  font-size: 2.5rem;
+  margin: 0;
+  line-height: 1.2;
+  word-break: break-word;
+}
+
+.highlight {
+  color: #00b894;
+}
+
+@media (max-width: 900px) {
+  .home-overlay h1 {
+    font-size: 2rem;
+  }
+  .home-overlay {
+    padding: 2rem 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .home-bg {
+    align-items: flex-start;
+    padding-top: 80px;
+  }
+  .home-overlay {
+    padding: 1rem 0.5rem;
+    border-radius: 10px;
+    max-width: 98vw;
+  }
+  .home-overlay h1 {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .home-overlay h1 {
+    font-size: 1rem;
+  }
+} 

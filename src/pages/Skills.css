@@ -1,0 +1,46 @@
+.skills-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.skill-item {
+  width: 100%;
+}
+
+.skill-label {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 16px;
+  background: #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  background: #00b894;
+  border-radius: 8px 0 0 8px;
+  transition: width 0.7s cubic-bezier(.4,2.3,.3,1);
+}
+
+@media (max-width: 700px) {
+  .skills-list {
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+  .skill-label {
+    font-size: 1rem;
+  }
+  .progress-bar {
+    height: 12px;
+  }
+} 
